@@ -4,6 +4,7 @@ import 'package:projektp6/pages/Userpage.dart';
 import 'package:projektp6/pages/challengepage.dart';
 import 'package:projektp6/pages/friendpage.dart';
 import 'package:projektp6/pages/homepage.dart';
+import 'package:projektp6/pages/midtestpage.dart';
 
 class Customnavbar extends StatelessWidget {
   final int selectedIndex;
@@ -11,7 +12,7 @@ class Customnavbar extends StatelessWidget {
 
   static final _tabs =[
     (icon:Icons.fort,label:"Home",page:const Homepage()),
-    (icon:Icons.assignment,label:"Mission",page:const Missionpage()),
+    (icon:Icons.assignment,label:"Mid Test",page:const Midtestpage()),
     (icon:Icons.local_fire_department,label:"Challenge",page:const Challengepage()),
     (icon:Icons.group,label:"Friend",page:const Friendpage()),
     (icon:Icons.person,label:"Account",page:const Userpage()),
